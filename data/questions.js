@@ -1,6 +1,501 @@
 window.QUESTION_BANK = {
- "generated": "2026-11-10 00:33",
+ "generated": "2026-11-17 00:39",
  "questions": [
+  {
+   "title": "Report: Millions of Americans Expected to Call Off Work Thursday to Play With Slinky",
+   "url": "https://theonion.com/report-millions-of-americans-expected-to-call-off-work-thursday-to-play-with-slinky/",
+   "date": "Mon, 16 Nov 2026 21:25:09 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Report: Millions Of Americans Expected To Call Off Work Thursday To Play With Slinky",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/1.5_Million_Americans_NIB_SS_PH.jpg"
+  },
+  {
+   "title": "Taylor Swift Invites Olivia Rodrigo to Collab Under Box Propped Up by Stick",
+   "url": "https://theonion.com/taylor-swift-invites-olivia-rodrigo-to-collab-under-box-propped-up-by-stick/",
+   "date": "Mon, 16 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Taylor Swift Invites Olivia Rodrigo To Collab Under Box Propped Up By Stick",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Taylor_Swift_NIB_IHA_GR.jpg"
+  },
+  {
+   "title": "Wife Would Have Liked Compliment, but ‘You Look Fine’ Will Do",
+   "url": "https://theonion.com/wife-would-have-liked-compliment-but-you-look-fine-will-do/",
+   "date": "Mon, 16 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Wife Would Have Liked Compliment, But ‘You Look Fine’ Will Do",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Wife_Would_NIB_IHA_PH.jpg"
+  },
+  {
+   "title": "‘Gilded Age’ Under Fire for Scene Depicting Ugly Hat",
+   "url": "https://theonion.com/gilded-age-under-fire-for-scene-depicting-ugly-hat/",
+   "date": "Mon, 16 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "‘Gilded Age’ Under Fire For Scene Depicting Ugly Hat",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Gilded_Age_NIB_MSDB_PH.jpg"
+  },
+  {
+   "title": "Student Inside Wake Forest Mascot Feels Costume Taking Over",
+   "url": "https://theonion.com/student-inside-wake-forest-mascot-feels-costume-taking-over/",
+   "date": "Sat, 14 Nov 2026 17:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Student Inside Wake Forest Mascot Feels Costume Taking Over",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Student_Inside_NIB_G_PH.jpg"
+  },
+  {
+   "title": "Jung Kook Leaves BTS for Blue Man Group",
+   "url": "https://theonion.com/jung-kook-leaves-bts-for-blue-man-group/",
+   "date": "Fri, 13 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Jung Kook Leaves BTS For Blue Man Group",
+   "image": "https://theonion.com/wp-content/uploads/2026/07/Jung_Kook_Leaves-NIB-IHA-G_rgb.jpg"
+  },
+  {
+   "title": "Rockstar Lets Dying Fan Play ‘Grand Theft Auto III’",
+   "url": "https://theonion.com/rockstar-lets-dying-fan-play-grand-theft-auto-iii/",
+   "date": "Fri, 13 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Rockstar Lets Dying Fan Play ‘Grand Theft Auto III’",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Rockstar_Lets_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "Grandpa Recalls Evolving Legs to Get to School",
+   "url": "https://theonion.com/grandpa-recalls-evolving-legs-to-get-to-school/",
+   "date": "Fri, 13 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Grandpa Recalls Evolving Legs To Get To School",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Grandpa_Recalls_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "EPA Assures Public That Air Still Safe for Non-Breathing Applications",
+   "url": "https://theonion.com/epa-assures-public-that-air-still-safe-for-non-breathing-applications/",
+   "date": "Fri, 13 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "EPA Assures Public That Air Still Safe For Non-Breathing Applications",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/EPA_Assures_Public-NIB-PH-G_rgb.jpg"
+  },
+  {
+   "title": "Trump Calls on American Gladiators to Finish Iran War",
+   "url": "https://theonion.com/trump-calls-on-american-gladiators-to-finish-iran-war/",
+   "date": "Thu, 12 Nov 2026 20:18:34 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Trump Calls On American Gladiators To Finish Iran War",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Trump_Calls_On-NIB-PH-G.jpg"
+  },
+  {
+   "title": "Chinese Spy Running Out of Excuses Not to Hang Out With JD Vance",
+   "url": "https://theonion.com/chinese-spy-running-out-of-excuses-not-to-hang-out-with-jd-vance/",
+   "date": "Thu, 12 Nov 2026 18:46:52 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Chinese Spy Running Out Of Excuses Not To Hang Out With JD Vance",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Chinese_Spy_Running_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "Jack Lowden Interviews for James Bond Job With AI Amazon Recruiter",
+   "url": "https://theonion.com/jack-lowden-interviews-for-james-bond-job-with-ai-amazon-recruiter/",
+   "date": "Thu, 12 Nov 2026 17:03:09 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Jack Lowden Interviews For James Bond Job With AI Amazon Recruiter",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Jack_Lowden_NIB_G_GR.jpg"
+  },
+  {
+   "title": "Oklahoma Bans Marrying for Love",
+   "url": "https://theonion.com/oklahoma-bans-marrying-for-love/",
+   "date": "Thu, 12 Nov 2026 16:42:17 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Oklahoma Bans Marrying For Love",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Oklahoma_Bans_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "Report: Sister’s Therapist Must Have Put Her Up to This",
+   "url": "https://theonion.com/report-sisters-therapist-must-have-put-her-up-to-this/",
+   "date": "Thu, 12 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Report: Sister’s Therapist Must Have Put Her Up To This",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Report_Sisters_Therapist_NIB_G_PH.jpg"
+  },
+  {
+   "title": "Rare Disorder Causes Man’s Immune System to Attack Portugal",
+   "url": "https://theonion.com/rare-disorder-causes-mans-immune-system-to-attack-portugal/",
+   "date": "Thu, 12 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Rare Disorder Causes Man’s Immune System To Attack Portugal",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Mans_Immune_System_NIB_IHA-GR-copy.jpg"
+  },
+  {
+   "title": "Hark, Who Goes There?",
+   "url": "https://theonion.com/hark-who-goes-there/",
+   "date": "Wed, 11 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Hark, Who Goes There?",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/STAT_Hark_Who_Goes_IHA_IL_R.jpg"
+  },
+  {
+   "title": "God Announces Cutting Hair Will Hurt Now",
+   "url": "https://theonion.com/god-announces-cutting-hair-will-hurt-now/",
+   "date": "Wed, 11 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "God Announces Cutting Hair Will Hurt Now",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/God_Announces_Cutting_NIB_G_PH_R-1.jpg"
+  },
+  {
+   "title": "Basketball Scouts See Potential in 7-Foot-5 Toddler",
+   "url": "https://theonion.com/basketball-scouts-see-potential-in-7-foot-5-toddler/",
+   "date": "Wed, 11 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Basketball Scouts See Potential In 7-Foot-5 Toddler",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/NBA_Prospects_NIB_IHA_GR-copy.jpg"
+  },
+  {
+   "title": "Evolution of the U.S. Flag",
+   "url": "https://theonion.com/evolution-of-the-u-s-flag-2/",
+   "date": "Wed, 11 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Evolution Of The U.S. Flag",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Evolution_of_US-Flag_Header.jpg"
+  },
+  {
+   "title": "Jensen Huang Vents About Investigation to New Russian Girlfriend",
+   "url": "https://theonion.com/jensen-huang-vents-about-investigation-to-new-russian-girlfriend/",
+   "date": "Tue, 10 Nov 2026 19:23:30 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Jensen Huang Vents About Investigation To New Russian Girlfriend",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Jensen_Huang_Vents-NIB-PH.jpg"
+  },
+  {
+   "title": "Is Violence Becoming Too Political?",
+   "url": "https://theonion.com/is-violence-becoming-too-political/",
+   "date": "Tue, 10 Nov 2026 18:45:16 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Is Violence Becoming Too Political?",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/ITK2605_DELIVERY_Webstill.jpg"
+  },
+  {
+   "title": "New Amazon Drone Hovers Above Customer Until They Order Something",
+   "url": "https://theonion.com/new-amazon-drone-hovers-above-customer-until-they-order-something/",
+   "date": "Tue, 10 Nov 2026 18:12:41 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "New Amazon Drone Hovers Above Customer Until They Order Something",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/New_Amazon_NIB_G_GR-socials.jpg"
+  },
+  {
+   "title": "Trump Gathers Cabinet in Situation Room to Watch Porn",
+   "url": "https://theonion.com/trump-gathers-cabinet-in-situation-room-to-watch-porn/",
+   "date": "Tue, 10 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Trump Gathers Cabinet In Situation Room To Watch Porn",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Trump_Gathers_NIB_IHA-GR-C.jpg"
+  },
+  {
+   "title": "Graceland Celebrates First Elvis Born in Captivity",
+   "url": "https://theonion.com/graceland-celebrates-first-elvis-born-in-captivity/",
+   "date": "Tue, 10 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Graceland Celebrates First Elvis Born In Captivity",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Graceland_Welcomes_First_Elvis_Born-C.jpg"
+  },
+  {
+   "title": "Robot Soldier Startup Can't Pay Staff After Founder Borrowed $4.6 Million From Company to Buy Home",
+   "url": "https://www.cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html?__source=androidappshare",
+   "date": "2026-11-14T15:14:40+00:00",
+   "source": "cnbc.com",
+   "real": true,
+   "original_title": "Robot soldier startup can't pay staff after founder borrowed $4.6 million from company to buy home",
+   "image": "https://image.cnbcfm.com/api/v1/image/108313716-17800536432026-03-12t071236z_1666355942_rc27fjaubt68_rtrmadp_0_tech-robots-conflict-zones.jpeg?v=1780053657&w=1920&h=1080"
+  },
+  {
+   "title": "VeggieTales Creator Says 'God Is Not Male' in 'Nonbinary' Row",
+   "url": "https://www.thepinknews.com/2026/11/11/phil-vischer-veggietales-god-nonbinary-james-talarico/",
+   "date": "2026-11-11T23:21:45+00:00",
+   "source": "thepinknews.com",
+   "real": true,
+   "original_title": "VeggieTales creator says 'God is not male' in 'nonbinary' row",
+   "image": "https://www.thepinknews.com/wp-content/uploads/2026/11/recap-VeggieTales-IMDB.jpg"
+  },
+  {
+   "title": "Japanese Stock Markets Switch to Fax Machines Amid Microsoft Outage",
+   "url": "https://www.the-express.com/news/world-news/219687/japanese-stock-markets-have-switched-fax-machines-amid-global-microsoft-outage",
+   "date": "2026-11-13T14:06:51+00:00",
+   "source": "the-express.com",
+   "real": true,
+   "original_title": "Japanese stock markets switch to fax machines amid Microsoft outage",
+   "image": "https://cdn-images.the-express.com/img/dynamic/12/1200x630/631989.jpg"
+  },
+  {
+   "title": "Russell Brand's Pubic Hair Removed From London Museum After Rape Conviction, Curator Says 'I Have No Desire to Hear His Name Again'",
+   "url": "https://variety.com/2026/global/news/russell-brands-pubic-hair-london-museum-removed-1236945231/",
+   "date": "2026-11-11T18:19:59+00:00",
+   "source": "variety.com",
+   "real": true,
+   "original_title": "Russell Brand's pubic hair removed from London museum after rape conviction, curator says 'I have no desire to hear his name again'",
+   "image": "https://variety.com/wp-content/uploads/2026/10/GettyImages-2300430525-1000.jpg?w=1000&h=563&crop=1"
+  },
+  {
+   "title": "Masked Wrestler Elected to Japan City Council Gets OK to Wear Mask in Chamber",
+   "url": "https://mainichi.jp/english/articles/20261110/p2a/00m/0na/033000c",
+   "date": "2026-11-10T14:32:14+00:00",
+   "source": "mainichi.jp",
+   "real": true,
+   "original_title": "Masked wrestler elected to Japan city council gets OK to wear mask in chamber",
+   "image": "https://cdn.mainichi.jp/vol1/2026/11/10/20261110p2a00m0na032000p/0c10.jpg?1"
+  },
+  {
+   "title": "Businessman Who Introduced Jensen Huang to Mistress Was Actually Her Husband",
+   "url": "https://www.chosun.com/english/world-en/2026/11/12/LULIHGZG7NDX7KN6UEOTQCVPTI/",
+   "date": "2026-11-12T23:19:34+00:00",
+   "source": "chosun.com",
+   "real": true,
+   "original_title": "Businessman Who Introduced Jensen Huang to Mistress Was Actually Her Husband",
+   "image": "https://www.chosun.com/resizer/v2/FELOIQSQVBAIPF3JVPSEYWQMUI.jpg?auth=65813812bf55e7ba0cc3b2ef9238969ec880575fd346dc27328dfb6b1b6e4b08&width=1200&height=630&smart=true"
+  },
+  {
+   "title": "Millions of Christmas Island Crabs Begin Their Annual Migration",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/australia-christmas-island-national-park-crab-migration/4821794854991/",
+   "date": "Mon, 16 Nov 2026 13:53:53 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4821794854991/2026/i/17948552127026/v1.5/Millions-of-Christmas-Island-crabs-begin-their-annual-migration.jpg",
+   "original_title": "Millions of Christmas Island crabs begin their annual migration"
+  },
+  {
+   "title": "Impulse Buy at Check-out Earns Man a $250,000 Lottery Prize",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/lotto-North-carolina-education-lottery-impulse-buy/4261794854438/",
+   "date": "Mon, 16 Nov 2026 13:43:02 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4261794854438/2026/i/17948545116016/v1.5/Impulse-buy-at-check-out-earns-man-a-250000-lottery-prize.jpg",
+   "original_title": "Impulse buy at check-out earns man a $250,000 lottery prize"
+  },
+  {
+   "title": "Men Wearing Boxing Gloves Break Medicine Ball Throwing Record",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/guinness-world-records-david-rush-medicine-ball/6441794848943/",
+   "date": "Mon, 16 Nov 2026 12:11:58 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6441794848943/2026/i/17948490987634/v1.5/Men-wearing-boxing-gloves-break-medicine-ball-throwing-record.jpg",
+   "original_title": "Men wearing boxing gloves break medicine ball throwing record"
+  },
+  {
+   "title": "Injured Owl Rescued on Florida College Campus",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/pembroke-pines-broward-college-owl/6111794847558/",
+   "date": "Mon, 16 Nov 2026 11:56:58 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6111794847558/2026/i/17948481588398/v1.5/Injured-owl-rescued-on-Florida-college-campus.jpg",
+   "original_title": "Injured owl rescued on Florida college campus"
+  },
+  {
+   "title": "540 People Dress as Rocky Balboa for Guinness World Record",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/guinness-world-records-rocky-balboa/7541794845020/",
+   "date": "Mon, 16 Nov 2026 11:08:42 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7541794845020/2026/i/17948451949256/v1.5/540-people-dress-as-Rocky-Balboa-for-Guinness-World-Record.jpg",
+   "original_title": "540 people dress as Rocky Balboa for Guinness World Record"
+  },
+  {
+   "title": "Police Find Spider Monkey Wandering Loose in Minnesota",
+   "url": "https://www.upi.com/Odd_News/2026/11/16/albert-lea-minnesota-spider-monkey/5631794844324/",
+   "date": "Mon, 16 Nov 2026 10:56:55 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5631794844324/2026/i/17948444676814/v1.5/Police-find-spider-monkey-wandering-loose-in-Minnesota.jpg",
+   "original_title": "Police find spider monkey wandering loose in Minnesota"
+  },
+  {
+   "title": "Iowa Town Searching for Missing Donkey",
+   "url": "https://www.upi.com/Odd_News/2026/11/13/glenwood-missing-donkey-iowa/4811794596207/",
+   "date": "Fri, 13 Nov 2026 13:59:33 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4811794596207/2026/i/17945963388254/v1.5/Iowa-town-searching-for-missing-donkey.jpg",
+   "original_title": "Iowa town searching for missing donkey"
+  },
+  {
+   "title": "Routine Grocery Trip Turns Into $1M Powerball Prize",
+   "url": "https://www.upi.com/Odd_News/2026/11/13/lotto-michigan-lottery-powerball-kroger-trip/2581794595630/",
+   "date": "Fri, 13 Nov 2026 13:48:40 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2581794595630/2026/upi/a3fe72bf033605dbd459d0d44ce460d1/v1.5/Routine-grocery-trip-turns-into-1M-Powerball-prize.jpg",
+   "original_title": "Routine grocery trip turns into $1M Powerball prize"
+  },
+  {
+   "title": "Sheep on the Lam for 45 Days Roped by 13-year-old Cowgirl",
+   "url": "https://www.upi.com/Odd_News/2026/11/13/sheep-wadsworth-ohio-lassoed/6691794592131/",
+   "date": "Fri, 13 Nov 2026 12:54:10 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6691794592131/2026/i/17945924316833/v1.5/Sheep-on-the-lam-for-45-days-roped-by-13-year-old-cowgirl.jpg",
+   "original_title": "Sheep on the lam for 45 days roped by 13-year-old cowgirl"
+  },
+  {
+   "title": "Reported Sick Alligator Turns Out to Be 'Runaway Pool Floatie'",
+   "url": "https://www.upi.com/Odd_News/2026/11/13/sugar-land-texas-inflatable-alligator/4041794588013/",
+   "date": "Fri, 13 Nov 2026 11:42:37 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4041794588013/2026/i/17945881197929/v1.5/Reported-sick-alligator-turns-out-to-be-runaway-pool-floatie.jpg",
+   "original_title": "Reported sick alligator turns out to be 'runaway pool floatie'"
+  },
+  {
+   "title": "'Just a Phase': Wild Turkey With Unusual Colors Caught on Camera",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/wisconsin-dnr-turkey-color/5191794509755/",
+   "date": "Thu, 12 Nov 2026 13:58:54 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5191794509755/2026/i/17945099106308/v1.5/Just-a-phase-Wild-turkey-with-unusual-colors-caught-on-camera.jpg",
+   "original_title": "'Just a phase': Wild turkey with unusual colors caught on camera"
+  },
+  {
+   "title": "Game Show Inspires S.C. Man's $200,000 Lottery Win",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/lotto-south-carolina-education-lottery-price-is-right/1511794508876/",
+   "date": "Thu, 12 Nov 2026 13:43:28 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1511794508876/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Game-show-inspires-SC-mans-200000-lottery-win.jpg",
+   "original_title": "Game show inspires S.C. man's $200,000 lottery win"
+  },
+  {
+   "title": "Idaho Deputies Rescue Cow Stuck in Cattle Guard",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/valley-county-idaho-cow-stuck-cattle-guard/9291794506180/",
+   "date": "Thu, 12 Nov 2026 13:38:01 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9291794506180/2026/i/17945086135752/v1.5/Idaho-deputies-rescue-cow-stuck-in-cattle-guard.jpg",
+   "original_title": "Idaho deputies rescue cow stuck in cattle guard"
+  },
+  {
+   "title": "California Artist Paddles Over 26 Miles in a Mushroom Boat",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/guinness-world-records-mushroom-boat/4761794505737/",
+   "date": "Thu, 12 Nov 2026 12:52:52 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4761794505737/2026/i/17945058805887/v1.5/California-artist-paddles-over-26-miles-in-a-mushroom-boat.jpg",
+   "original_title": "California artist paddles over 26 miles in a mushroom boat"
+  },
+  {
+   "title": "Upside-down Bobcat Rescued From Barbed Wire Fence in Florida",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/martin-county-florida-bobcat-barbed-wire/5931794501662/",
+   "date": "Thu, 12 Nov 2026 11:43:26 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5931794501662/2026/i/17945017662362/v1.5/Upside-down-bobcat-rescued-from-barbed-wire-fence-in-Florida.jpg",
+   "original_title": "Upside-down bobcat rescued from barbed wire fence in Florida"
+  },
+  {
+   "title": "N.J. Officials Warn Residents Not to Chase Loose Emu",
+   "url": "https://www.upi.com/Odd_News/2026/11/12/loose-emu-pine-barrens-new-jersey/8421794500759/",
+   "date": "Thu, 12 Nov 2026 11:40:55 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8421794500759/2026/upi_com/2f8196ba662b84985f41d1f6347ca9a2/v1.5/NJ-officials-warn-residents-not-to-chase-loose-emu.jpg",
+   "original_title": "N.J. officials warn residents not to chase loose emu"
+  },
+  {
+   "title": "Moose Caught on Camera Sliding Down Icy Alaska Driveway",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/moose-ice-driveway-anchorage/2421794423445/",
+   "date": "Wed, 11 Nov 2026 13:59:55 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2421794423445/2026/i/17944235597061/v1.5/Moose-caught-on-camera-sliding-down-icy-Alaska-driveway.jpg",
+   "original_title": "Moose caught on camera sliding down icy Alaska driveway"
+  },
+  {
+   "title": "Daughter Helps N.C. Man Pick $100,000-winning Powerball Numbers",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/lotto-North-Carolina-Education-Lottery-powerball-daughter/9021794423108/",
+   "date": "Wed, 11 Nov 2026 13:54:02 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9021794423108/2026/upi/496552d78226f4e2c08feb08bcae2000/v1.5/Daughter-helps-NC-man-pick-100000-winning-Powerball-numbers.jpg",
+   "original_title": "Daughter helps N.C. man pick $100,000-winning Powerball numbers"
+  },
+  {
+   "title": "Mystery Pig Up for Adoption in California Suburb",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/mystery-pig-pomona-california/1921794421946/",
+   "date": "Wed, 11 Nov 2026 13:36:41 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1921794421946/2026/i/17944221701011/v1.5/Mystery-pig-up-for-adoption-in-California-suburb.jpg",
+   "original_title": "Mystery pig up for adoption in California suburb"
+  },
+  {
+   "title": "Viral Video Shows Two Horses Boarding Detroit City Bus",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/detroit-department-of-transportation-bus-horses/3901794421288/",
+   "date": "Wed, 11 Nov 2026 13:26:12 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3901794421288/2026/i/17944215427391/v1.5/Viral-video-shows-two-horses-boarding-Detroit-city-bus.jpg",
+   "original_title": "Viral video shows two horses boarding Detroit city bus"
+  },
+  {
+   "title": "South Carolina Deputies Struggle to Capture Elusive Emu",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/greenville-county-south-carolina-emu/5551794412960/",
+   "date": "Wed, 11 Nov 2026 11:04:43 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5551794412960/2026/i/17944130509326/v1.5/South-Carolina-deputies-struggle-to-capture-elusive-emu.jpg",
+   "original_title": "South Carolina deputies struggle to capture elusive emu"
+  },
+  {
+   "title": "Texas Zoo Responds to Complaints About Halloween Being Too Scary",
+   "url": "https://www.upi.com/Odd_News/2026/11/11/caldwell-zoo-tyler-texas-halloween-petition/7271794412149/",
+   "date": "Wed, 11 Nov 2026 10:54:26 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7271794412149/2026/i/17944123415016/v1.5/Texas-zoo-responds-to-complaints-about-Halloween-being-too-scary.jpg",
+   "original_title": "Texas zoo responds to complaints about Halloween being too scary"
+  },
+  {
+   "title": "Rare Orange-yellow Fish Found in New York Harbor",
+   "url": "https://www.upi.com/Odd_News/2026/11/10/yellow-orange-burbot-otswego-harbor/5541794336875/",
+   "date": "Tue, 10 Nov 2026 13:58:24 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5541794336875/2026/i/17943370544078/v1.5/Rare-orange-yellow-fish-found-in-New-York-harbor.jpg",
+   "original_title": "Rare orange-yellow fish found in New York harbor"
+  },
+  {
+   "title": "Michigan Man Collects $500,000 Lottery Prize From Christmas",
+   "url": "https://www.upi.com/Odd_News/2026/11/10/lotto-michigan-lottery-christmas-ticket/6731794336183/",
+   "date": "Tue, 10 Nov 2026 13:44:33 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6731794336183/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Michigan-man-collects-500000-lottery-prize-from-Christmas.jpg",
+   "original_title": "Michigan man collects $500,000 lottery prize from Christmas"
+  },
+  {
+   "title": "Plastic Pumpkin Removed From Deer's Face After 10 Days",
+   "url": "https://www.upi.com/Odd_News/2026/11/10/deer-plastic-pumpkin-hines-park-westland-michigan/7381794333324/",
+   "date": "Tue, 10 Nov 2026 12:58:47 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7381794333324/2026/i/17943334593741/v1.5/Plastic-pumpkin-removed-from-deers-face-after-10-days.jpg",
+   "original_title": "Plastic pumpkin removed from deer's face after 10 days"
+  },
   {
    "title": "Entenmann’s CEO Announces He Happy to Share Donut Secrets With Chinese Spies in Exchange for Sex",
    "url": "https://theonion.com/entenmanns-ceo-announces-he-happy-to-share-donut-secrets-with-chinese-spies-in-exchange-for-sex/",

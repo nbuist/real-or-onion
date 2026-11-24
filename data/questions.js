@@ -1,6 +1,483 @@
 window.QUESTION_BANK = {
- "generated": "2026-11-17 00:39",
+ "generated": "2026-11-24 03:10",
  "questions": [
+  {
+   "title": "Nvidia Stock Surges After Aroused Jensen Huang Announces He’s Close",
+   "url": "https://theonion.com/nvidia-stock-surges-after-aroused-jensen-huang-announces-hes-close/",
+   "date": "Mon, 23 Nov 2026 20:25:55 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Nvidia Stock Surges After Aroused Jensen Huang Announces He’s Close",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Nvidia_Stock_SB_G_PH-socials.jpg"
+  },
+  {
+   "title": "Plumber Followed Around by Some Sort of Plumbing Squire",
+   "url": "https://theonion.com/plumber-followed-around-by-some-sort-of-plumbing-squire/",
+   "date": "Mon, 23 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Plumber Followed Around By Some Sort Of Plumbing Squire",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Plumber_Followed_Around-NIB-IHA-G.jpg"
+  },
+  {
+   "title": "Michael Jordan: ‘Every Time I Slept in Hanes Underwear I Had a Nightmare’",
+   "url": "https://theonion.com/michael-jordan-every-time-i-slept-in-hanes-underwear-i-had-a-nightmare/",
+   "date": "Mon, 23 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Michael Jordan: ‘Every Time I Slept In Hanes Underwear I Had A Nightmare’",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Michael_Jordan_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "Chiefs Broadcast Cuts to Disheveled Taylor Swift Sitting at Home",
+   "url": "https://theonion.com/chiefs-broadcast-cuts-to-disheveled-taylor-swift-sitting-at-home/",
+   "date": "Sun, 22 Nov 2026 18:30:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Chiefs Broadcast Cuts To Disheveled Taylor Swift Sitting At Home",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Cheifs_Broadcast_SB_G_GR-socials.jpg"
+  },
+  {
+   "title": "Zamboni Driver Says Crushed-Up Dead Guy Was on Ice Before He Got There",
+   "url": "https://theonion.com/zamboni-driver-says-crushed-up-dead-guy-was-on-ice-before-he-got-there/",
+   "date": "Fri, 20 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Zamboni Driver Says Crushed-Up Dead Guy Was On Ice Before He Got There",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Zamboni-Driver-Says_NIB-IHA-G.jpg"
+  },
+  {
+   "title": "Nude Guy in Parking Lot Hopefully Time Traveler",
+   "url": "https://theonion.com/nude-guy-in-parking-lot-hopefully-time-traveler/",
+   "date": "Fri, 20 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Nude Guy In Parking Lot Hopefully Time Traveler",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/NUde_Guy_In-NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "Iran Claims Credit for Hack That Turned Cattle Into Apex Predators",
+   "url": "https://theonion.com/iran-claims-credit-for-hack-that-turned-cattle-into-apex-predators/",
+   "date": "Fri, 20 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Iran Claims Credit For Hack That Turned Cattle Into Apex Predators",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Iran_Claims_NIB_G_GR.jpg"
+  },
+  {
+   "title": "The Best and Worst Series Finales of All Time",
+   "url": "https://theonion.com/the-best-and-worst-series-finales-of-all-time/",
+   "date": "Fri, 20 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "The Best And Worst Series Finales Of All Time",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Best_And_Worst_Series_Finales-FPE.jpg"
+  },
+  {
+   "title": "U.S. Loses Greaser Elimination Status",
+   "url": "https://theonion.com/u-s-loses-greaser-elimination-status/",
+   "date": "Thu, 19 Nov 2026 23:05:59 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "U.S. Loses Greaser Elimination Status",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/US_Loses_Greaser-NIB-IHA-G.jpg"
+  },
+  {
+   "title": "‘I Never Consented to Being Filmed Naked,’ Says Nude Billy Evans in New Interview",
+   "url": "https://theonion.com/i-never-consented-to-being-filmed-naked-says-nude-billy-evans-in-new-interview/",
+   "date": "Thu, 19 Nov 2026 22:12:10 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "‘I Never Consented To Being Filmed Naked,’ Says Nude Billy Evans In New Interview",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/I_Never_Consented_SB_IHA_PH_social.jpg"
+  },
+  {
+   "title": "Creature in Basement Helping With the Rat Problem",
+   "url": "https://theonion.com/creature-in-basement-helping-with-the-rat-problem/",
+   "date": "Thu, 19 Nov 2026 16:50:01 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Creature In Basement Helping With The Rat Problem",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Creature_In_Basement_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "Tom Brady Asks Candice Swanepoel If He Can Use Her Phone to Check Gisele’s Instagram",
+   "url": "https://theonion.com/tom-brady-asks-candice-swanepoel-if-he-can-use-her-phone-to-check-giseles-instagram/",
+   "date": "Thu, 19 Nov 2026 16:44:37 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Tom Brady Asks Candice Swanepoel If He Can Use Her Phone To Check Gisele’s Instagram",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Tom_Brady_NIB_G_GR.jpg"
+  },
+  {
+   "title": "Mike Johnson Trails Off as Letters on Teleprompter Transform Into Dancing Genitals",
+   "url": "https://theonion.com/mike-johnson-trails-off-as-letters-on-teleprompter-transform-into-dancing-genitals/",
+   "date": "Thu, 19 Nov 2026 16:39:02 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Mike Johnson Trails Off As Letters On Teleprompter Transform Into Dancing Genitals",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Mike_Johnson_Trails_NIB_G_PH.jpg"
+  },
+  {
+   "title": "The Onion’s Exclusive Interview With Dario Amodei",
+   "url": "https://theonion.com/the-onions-exclusive-interview-with-dario-amodei/",
+   "date": "Thu, 19 Nov 2026 16:34:38 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "The Onion’s Exclusive Interview With Dario Amodei",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/INT_Dario_Amodei_G_PH.jpg"
+  },
+  {
+   "title": "Artists Share Their Reactions to the 2027 Grammy Nominations",
+   "url": "https://theonion.com/artists-share-their-reactions-to-the-2027-grammy-nominations/",
+   "date": "Thu, 19 Nov 2026 14:35:48 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Artists Share Their Reactions To The 2027 Grammy Nominations",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/EXP_Stars_React_Grammys_G_PH.jpg"
+  },
+  {
+   "title": "Mothman Museum Worker Growing Tired of Robert Eggers’ Questions",
+   "url": "https://theonion.com/mothman-museum-worker-growing-tired-of-robert-eggers-questions/",
+   "date": "Thu, 19 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Mothman Museum Worker Growing Tired Of Robert Eggers’ Questions",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Mothman_Museum_NIB_G_GR-socials.jpg"
+  },
+  {
+   "title": "Receiver Who Just Got Fucking Annihilated Rewrites Narrative With Triumphant First Down Pointing Motion",
+   "url": "https://theonion.com/receiver-who-just-got-fucking-annihilated-rewrites-narrative-with-triumphant-first-down-pointing-motion/",
+   "date": "Thu, 19 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Receiver Who Just Got Fucking Annihilated Rewrites Narrative With Triumphant First Down Pointing Motion",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Receiver_Who_Just-PH.jpg"
+  },
+  {
+   "title": "AI Girlfriend Spending a Lot of Time With AI Personal Trainer",
+   "url": "https://theonion.com/ai-girlfriend-spending-a-lot-of-time-with-ai-personal-trainer/",
+   "date": "Wed, 18 Nov 2026 16:52:44 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "AI Girlfriend Spending A Lot Of Time With AI Personal Trainer",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/AI_Girlfriend_NIB_IHA_PH.jpg"
+  },
+  {
+   "title": "Trump Holds Emergency Press Conference to Explain ‘Ohana’ Means Family",
+   "url": "https://theonion.com/trump-holds-emergency-press-conference-to-explain-ohana-means-family/",
+   "date": "Wed, 18 Nov 2026 16:42:06 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Trump Holds Emergency Press Conference To Explain ‘Ohana’ Means Family",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Trump_Holds_Emergency_Ohana_Family_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "FBI to Stop Tracking Serial Killers",
+   "url": "https://theonion.com/fbi-to-stop-tracking-serial-killers/",
+   "date": "Wed, 18 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "FBI To Stop Tracking Serial Killers",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/FBI_To_Stop-JUMP-NIB_IHA_GR-copy.jpg"
+  },
+  {
+   "title": "Military Hero Being Honored on Court Clearly a Bellhop",
+   "url": "https://theonion.com/military-hero-being-honored-on-court-clearly-a-bellhop/",
+   "date": "Wed, 18 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Military Hero Being Honored On Court Clearly A Bellhop",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Military_Hero_SB-IHA_GR-C_0ee32b.jpg"
+  },
+  {
+   "title": "Mike Johnson Claims He Was Target of Temptation Attempt",
+   "url": "https://theonion.com/mike-johnson-claims-he-was-target-of-temptation-attempt/",
+   "date": "Wed, 18 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Mike Johnson Claims He Was Target Of Temptation Attempt",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Mike_Johnson_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "Is Anyone Watching This?",
+   "url": "https://theonion.com/is-anyone-watching-this/",
+   "date": "Tue, 17 Nov 2026 18:11:56 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Is Anyone Watching This?",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/ITK2606_DELIVERY_Webstill.jpg"
+  },
+  {
+   "title": "Basketball Viewers Disturbed After Jack Nicholson Spotted Courtside at 8 Simultaneous NBA Games",
+   "url": "https://theonion.com/basketball-viewers-disturbed-after-jack-nicholson-spotted-courtside-at-8-simultaneous-nba-games/",
+   "date": "Tue, 17 Nov 2026 15:36:08 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Basketball Viewers Disturbed After Jack Nicholson Spotted Courtside At 8 Simultaneous NBA Games",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Basketball_Viewers_Disturbed_NIB_IHA_GR_R.jpg"
+  },
+  {
+   "title": "They Did a ‘MythBusters’ on That, Father-In-Law Sources Report",
+   "url": "https://theonion.com/they-did-a-mythbusters-on-that-father-in-law-sources-report/",
+   "date": "Tue, 17 Nov 2026 15:28:42 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "They Did A ‘MythBusters’ On That, Father-In-Law Sources Report",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Mythbusters_NIB_IHA_PH__FPE_Social.jpg"
+  },
+  {
+   "title": "Cancer Patient Charged Extra $2,000 to Ring Bell",
+   "url": "https://theonion.com/cancer-patient-charged-extra-2000-to-ring-bell/",
+   "date": "Tue, 17 Nov 2026 15:20:50 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Cancer Patient Charged Extra $2,000 To Ring Bell",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Cancer_Patient_NIB_G_PH.jpg"
+  },
+  {
+   "title": "Teens Moving Through Subway Cars Must Not Realize Enlightenment Lies Wherever They Are",
+   "url": "https://theonion.com/teens-moving-through-subway-cars-must-not-realize-enlightenment-lies-wherever-they-are/",
+   "date": "Tue, 17 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Teens Moving Through Subway Cars Must Not Realize Enlightenment Lies Wherever They Are",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Teens_Moving_Through_NIB-IHA_GR.jpg"
+  },
+  {
+   "title": "‘GTA VI’ Delayed to Avoid Competition With ‘Horny Mahjong: the Witches of Panty Mountain’",
+   "url": "https://theonion.com/gta-vi-delayed-to-avoid-competition-with-horny-mahjong-the-witches-of-panty-mountain/",
+   "date": "Tue, 17 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "‘GTA VI’ Delayed To Avoid Competition With ‘Horny Mahjong: The Witches Of Panty Mountain’",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/GTA_VI_Delayed_NIB_IHA_GR.jpg"
+  },
+  {
+   "title": "Tarp Laid Over Pacific Ocean for Winter",
+   "url": "https://theonion.com/tarp-laid-over-pacific-ocean-for-winter/",
+   "date": "Tue, 17 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Tarp Laid Over Pacific Ocean For Winter",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Tarp_Laid_SB_S_GR-socials.jpg"
+  },
+  {
+   "title": "England Town Erects Bronze Statue of Beloved Local Cat",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/britiain-susie-cat-statue-dorchester-england/8391795459498/",
+   "date": "Mon, 23 Nov 2026 13:49:01 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8391795459498/2026/i/17954597107894/v1.5/England-town-erects-bronze-statue-of-beloved-local-cat.jpg",
+   "original_title": "England town erects bronze statue of beloved local cat"
+  },
+  {
+   "title": "Maryland Woman Wins Her Second Big Scratch-off Lottery Prize",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/lotto-maryland-lottery-second-big-scratch-off-prize/5591795458913/",
+   "date": "Mon, 23 Nov 2026 13:36:38 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5591795458913/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Maryland-woman-wins-her-second-big-scratch-off-lottery-prize.jpg",
+   "original_title": "Maryland woman wins her second big scratch-off lottery prize"
+  },
+  {
+   "title": "Idaho Man Skates 19 Miles While Juggling to Break World Record",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/guinness-world-records-david-rush-juggling-skates/2691795457460/",
+   "date": "Mon, 23 Nov 2026 13:14:01 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2691795457460/2026/i/17954576081480/v1.5/Idaho-man-skates-19-miles-while-juggling-to-break-world-record.jpg",
+   "original_title": "Idaho man skates 19 miles while juggling to break world record"
+  },
+  {
+   "title": "Man Runs Half Marathon While Carrying a Pizza to Attempt World Record",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/guinness-world-records-pizza-marathon/7561795456749/",
+   "date": "Mon, 23 Nov 2026 13:01:33 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7561795456749/2026/i/17954568605492/v1.5/Man-runs-half-marathon-while-carrying-a-pizza-to-attempt-world-record.jpg",
+   "original_title": "Man runs half marathon while carrying a pizza to attempt world record"
+  },
+  {
+   "title": "Cat Rescued From Deep Inside Virginia Underground Drain",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/cat-rescued-underground-drain-richmond/1141795451639/",
+   "date": "Mon, 23 Nov 2026 11:36:51 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1141795451639/2026/i/17954517481690/v1.5/Cat-rescued-from-deep-inside-Virginia-underground-drain.jpg",
+   "original_title": "Cat rescued from deep inside Virginia underground drain"
+  },
+  {
+   "title": "Deer Gets Stuck Between House and Deck in Wisconsin",
+   "url": "https://www.upi.com/Odd_News/2026/11/23/wausatosa-deer-deck-house-rescue/7571795451167/",
+   "date": "Mon, 23 Nov 2026 11:29:18 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7571795451167/2026/i/17954513458051/v1.5/Deer-gets-stuck-between-house-and-deck-in-Wisconsin.jpg",
+   "original_title": "Deer gets stuck between house and deck in Wisconsin"
+  },
+  {
+   "title": "North Carolina Highway Covered in Spilled Corn",
+   "url": "https://www.upi.com/Odd_News/2026/11/20/ncdot-corn-spill-western-mountain/3571795200145/",
+   "date": "Fri, 20 Nov 2026 13:44:24 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3571795200145/2026/i/17952002245706/v1.5/North-Carolina-highway-covered-in-spilled-corn.jpg",
+   "original_title": "North Carolina highway covered in spilled corn"
+  },
+  {
+   "title": "Florida Police Find Reported Garage 'Intruder' Was Runsaway Pig",
+   "url": "https://www.upi.com/Odd_News/2026/11/20/casselberry-police-pig-bacon/8891795199569/",
+   "date": "Fri, 20 Nov 2026 13:35:08 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8891795199569/2026/i/17951996869222/v1.5/Florida-police-find-reported-garage-intruder-was-runaway-pig.jpg",
+   "original_title": "Florida police find reported garage 'intruder' was runsaway pig"
+  },
+  {
+   "title": "Maryland Store Sells 2 Big Prize Lottery Tickets in 24 Hours",
+   "url": "https://www.upi.com/Odd_News/2026/11/20/lotto-maryland-lottery-big-prizes-same-store/3731795199278/",
+   "date": "Fri, 20 Nov 2026 13:29:18 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3731795199278/2026/upi/8fe2fd97e1ecf543c62bff636f608158/v1.5/Maryland-store-sells-2-big-prize-lottery-tickets-in-24-hours.jpg",
+   "original_title": "Maryland store sells 2 big prize lottery tickets in 24 hours"
+  },
+  {
+   "title": "Daredevil Zip Lines Nearly 570 Feet While on Fire",
+   "url": "https://www.upi.com/Odd_News/2026/11/20/poland-guinness-world-records-zip-line-fire/1931795195407/",
+   "date": "Fri, 20 Nov 2026 12:29:24 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1931795195407/2026/i/17951956625060/v1.5/Daredevil-zip-lines-nearly-570-feet-while-on-fire.jpg",
+   "original_title": "Daredevil zip lines nearly 570 feet while on fire"
+  },
+  {
+   "title": "Loose Horse Wrangled After Visiting Virginia McDonald's",
+   "url": "https://www.upi.com/Odd_News/2026/11/20/loose-horse-mcdonalds-virginia/4481795190955/",
+   "date": "Fri, 20 Nov 2026 11:11:52 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4481795190955/2026/i/17951910933037/v1.5/Loose-horse-wrangled-after-visiting-Virginia-McDonalds.jpg",
+   "original_title": "Loose horse wrangled after visiting Virginia McDonald's"
+  },
+  {
+   "title": "'Pepper Pileup' Closes Two Lanes of Busy Florida Road",
+   "url": "https://www.upi.com/Odd_News/2026/11/19/fort-myers-florida-green-peppers-spilled-road/5881795114056/",
+   "date": "Thu, 19 Nov 2026 13:50:16 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5881795114056/2026/i/17951141841520/v1.5/Pepper-pileup-closes-two-lanes-of-busy-Florida-road.jpg",
+   "original_title": "'Pepper pileup' closes two lanes of busy Florida road"
+  },
+  {
+   "title": "Toronto Police, Firefighters Chase Loose Chickens Around Parking Lot",
+   "url": "https://www.upi.com/Odd_News/2026/11/19/canada-toronto-parking-lot-chickens/6841795113110/",
+   "date": "Thu, 19 Nov 2026 13:37:21 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6841795113110/2026/i/17951133713294/v1.5/Toronto-police-firefighters-chase-loose-chickens-around-parking-lot.jpg",
+   "original_title": "Toronto police, firefighters chase loose chickens around parking lot"
+  },
+  {
+   "title": "School Holds Drawing to Encourage Students Not to Skip for 'GTA VI'",
+   "url": "https://www.upi.com/Odd_News/2026/11/19/belfast-boys-model-school-grand-theft-auto-release/3581795108330/",
+   "date": "Thu, 19 Nov 2026 12:24:21 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3581795108330/2026/upi_com/fc4d903574fabd52caf990230c2c9e91/v1.5/School-holds-drawing-to-encourage-students-not-to-skip-for-GTA-VI.jpg",
+   "original_title": "School holds drawing to encourage students not to skip for 'GTA VI'"
+  },
+  {
+   "title": "Man Paints Lady Liberty in 43.5 Seconds for Guinness World Records Day",
+   "url": "https://www.upi.com/Odd_News/2026/11/19/Guinness-World-Records-Day-2026/1211795031689/",
+   "date": "Thu, 19 Nov 2026 05:00:06 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1211795031689/2026/i/17950317798598/v1.5/Man-paints-Lady-Liberty-in-435-seconds-for-Guinness-World-Records-Day.jpg",
+   "original_title": "Man paints Lady Liberty in 43.5 seconds for Guinness World Records Day"
+  },
+  {
+   "title": "Stray Dog Joins Coyote Pack in Arizona",
+   "url": "https://www.upi.com/Odd_News/2026/11/18/tucson-dog-coyote-pack/4721795027869/",
+   "date": "Wed, 18 Nov 2026 13:55:26 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4721795027869/2026/i/17950280768290/v1.5/Stray-dog-joins-coyote-pack-in-Arizona.jpg",
+   "original_title": "Stray dog joins coyote pack in Arizona"
+  },
+  {
+   "title": "Airline: Brown Substance Covering Bags Was Peanut Butter, Not Poop",
+   "url": "https://www.upi.com/Odd_News/2026/11/18/american-airlines-atlanta-airport-peanut-butter/3461795025062/",
+   "date": "Wed, 18 Nov 2026 13:08:07 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3461795025062/2026/i/17950252352317/v1.5/Airline-Brown-substance-covering-bags-was-peanut-butter-not-poop.jpg",
+   "original_title": "Airline: Brown substance covering bags was peanut butter, not poop"
+  },
+  {
+   "title": "Wedged Dog Rescued From Between Shipping Containers in California",
+   "url": "https://www.upi.com/Odd_News/2026/11/18/wedged-dog-containers-Duarte/1681795020377/",
+   "date": "Wed, 18 Nov 2026 11:48:34 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1681795020377/2026/i/17950204713567/v1.5/Wedged-dog-rescued-from-between-shipping-containers-in-California.jpg",
+   "original_title": "Wedged dog rescued from between shipping containers in California"
+  },
+  {
+   "title": "Stuck Owl Rescued From Vehicle's Front Grille in North Carolina",
+   "url": "https://www.upi.com/Odd_News/2026/11/18/barred-owl-front-grille/2441795020007/",
+   "date": "Wed, 18 Nov 2026 11:42:30 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2441795020007/2026/i/17950201031242/v1.5/Stuck-owl-rescued-from-vehicles-front-grille-in-North-Carolina.jpg",
+   "original_title": "Stuck owl rescued from vehicle's front grille in North Carolina"
+  },
+  {
+   "title": "NASA’s Voyager 1 Has Reached 1 Light‑day From Earth, the First Human‑made Object in Space to Reach That Distance",
+   "url": "https://www.upi.com/Odd_News/2026/11/18/voyager-1-one-light-day-from-earth/5931795019381/",
+   "date": "Wed, 18 Nov 2026 11:36:23 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5931795019381/2026/upi/5f6cf535331805041252434441dc0cbb/v1.5/NASAs-Voyager-1-has-reached-1-lightday-from-Earth.jpg",
+   "original_title": "NASA’s Voyager 1 has reached 1 light‑day from Earth, the first human‑made object in space to reach that distance"
+  },
+  {
+   "title": "Sheep on the Lam Eluding Capture in Connecticut",
+   "url": "https://www.upi.com/Odd_News/2026/11/17/escaped-sheep-wolcott-connecticutt/8641794936048/",
+   "date": "Tue, 17 Nov 2026 12:24:25 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8641794936048/2026/i/17949362297297/v1.5/Sheep-on-the-lam-eluding-capture-in-Connecticut.jpg",
+   "original_title": "Sheep on the lam eluding capture in Connecticut"
+  },
+  {
+   "title": "'Unicorn' Deer Caught on Trail Camera in Estonia",
+   "url": "https://www.upi.com/Odd_News/2026/11/17/estonia-saaremaa-unicorn-roe-deer/2271794935267/",
+   "date": "Tue, 17 Nov 2026 12:13:14 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2271794935267/2026/i/17949355524182/v1.5/Unicorn-deer-caught-on-trail-camera-in-Estonia.jpg",
+   "original_title": "'Unicorn' deer caught on trail camera in Estonia"
+  },
+  {
+   "title": "Python Panic Sparked by 9-year-old's AI-generated Toilet Photo",
+   "url": "https://www.upi.com/Odd_News/2026/11/17/italy-castelfidardo-ai-generated-python-toilet/2661794933231/",
+   "date": "Tue, 17 Nov 2026 11:41:54 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2661794933231/2026/upi_com/1dbb6a3882cb85785c7ae33374fa2292/v1.5/Python-panic-sparked-by-9-year-olds-AI-generated-toilet-photo.jpg",
+   "original_title": "Python panic sparked by 9-year-old's AI-generated toilet photo"
+  },
+  {
+   "title": "Three 'Stubborn as Heck' Goats Elude Capture in Rhode Island",
+   "url": "https://www.upi.com/Odd_News/2026/11/17/three-goats-east-greenwich-rhode-island/6841794929949/",
+   "date": "Tue, 17 Nov 2026 10:41:27 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6841794929949/2026/i/17949300418377/v1.5/Three-stubborn-as-heck-goats-elude-capture-in-Rhode-Island.jpg",
+   "original_title": "Three 'stubborn as heck' goats elude capture in Rhode Island"
+  },
   {
    "title": "Report: Millions of Americans Expected to Call Off Work Thursday to Play With Slinky",
    "url": "https://theonion.com/report-millions-of-americans-expected-to-call-off-work-thursday-to-play-with-slinky/",

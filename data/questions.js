@@ -1,6 +1,330 @@
 window.QUESTION_BANK = {
- "generated": "2026-11-24 03:10",
+ "generated": "2026-12-01 07:30",
  "questions": [
+  {
+   "title": "Man Grateful Visiting Parents Gone So He Can Return to Pathetic Existence",
+   "url": "https://theonion.com/man-grateful-visiting-parents-gone-so-he-can-return-to-pathetic-existence/",
+   "date": "Mon, 30 Nov 2026 21:06:01 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Man Grateful Visiting Parents Gone So He Can Return To Pathetic Existence",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Man_Grateful_Visiting_NIB_PH_G.jpg"
+  },
+  {
+   "title": "Diary Excerpts Reveal Pope Francis Had Multiple Encounters With Dennis the Menace",
+   "url": "https://theonion.com/diary-excerpts-reveal-pope-francis-had-multiple-encounters-with-dennis-the-menace/",
+   "date": "Mon, 30 Nov 2026 20:07:37 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Diary Excerpts Reveal Pope Francis Had Multiple Encounters With Dennis The Menace",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Diary_Excerpt_NIB_IHA_GR.jpg"
+  },
+  {
+   "title": "Disney Rereleases ‘Hexed’ as ‘Zootopia 3’",
+   "url": "https://theonion.com/disney-rereleases-hexed-as-zootopia-3/",
+   "date": "Mon, 30 Nov 2026 18:50:34 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Disney Rereleases ‘Hexed’ As ‘Zootopia 3’",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Disney_Rereleases_SB_MSDB_PH-socials.jpg"
+  },
+  {
+   "title": "HHS Launches Civil Sperm Corps to Boost U.S. Fertility",
+   "url": "https://theonion.com/hhs-launches-civil-sperm-corps-to-boost-u-s-fertility/",
+   "date": "Mon, 30 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "HHS Launches Civil Sperm Corps To Boost U.S. Fertility",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/HHS_Launches_Civil_Sperm-NIB-IHA.jpg"
+  },
+  {
+   "title": "Lethal Injection Eyeballed",
+   "url": "https://theonion.com/lethal-injection-eyeballed/",
+   "date": "Mon, 30 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Lethal Injection Eyeballed",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Lethal_Injection_Eyeballed_SB-IHA_GR-SOCIAL.jpg"
+  },
+  {
+   "title": "BYU Fans Storm Field in Single-File Line",
+   "url": "https://theonion.com/byu-fans-storm-field-in-single-file-line/",
+   "date": "Sun, 29 Nov 2026 00:05:24 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "BYU Fans Storm Field In Single-File Line",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/BYU_Fans_Swarm_SB_IHA-GR-SOCIAL.jpg"
+  },
+  {
+   "title": "Hasbro Reveals Every Furby Contains Small Amount of Edible Dark Meat",
+   "url": "https://theonion.com/hasbro-reveals-every-furby-contains-small-amount-of-edible-dark-meat/",
+   "date": "Fri, 27 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Hasbro Reveals Every Furby Contains Small Amount Of Edible Dark Meat",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Hasbro_Reveals-NIB-PH.jpg"
+  },
+  {
+   "title": "DoorDash Driver Politely Declines Offer to Spend Thanksgiving With Brad Pitt",
+   "url": "https://theonion.com/doordash-driver-politely-declines-offer-to-spend-thanksgiving-with-brad-pitt/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "DoorDash Driver Politely Declines Offer To Spend Thanksgiving With Brad Pitt",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Doordash_Driver_NIB_G_GR.jpg"
+  },
+  {
+   "title": "Gavin Newsom Spends Thanksgiving Volunteering at Homeless Encampment Sweep",
+   "url": "https://theonion.com/gavin-newsom-spends-thanksgiving-volunteering-at-homeless-encampment-sweep/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Gavin Newsom Spends Thanksgiving Volunteering At Homeless Encampment Sweep",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Gavin_Newsom_Spends_NIB_IHA_GR.jpg"
+  },
+  {
+   "title": "Girl Cousin Absolutely Walloped in Thanksgiving Backyard Football Game",
+   "url": "https://theonion.com/girl-cousin-absolutely-walloped-in-thanksgiving-backyard-football-game/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Girl Cousin Absolutely Walloped In Thanksgiving Backyard Football Game",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Girl_Cousin_NIB_IHA_PH.jpg"
+  },
+  {
+   "title": "Cousin at Thanksgiving Returns From Bathroom Having Gone Through Puberty",
+   "url": "https://theonion.com/cousin-at-thanksgiving-returns-from-bathroom-having-gone-through-puberty/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Cousin At Thanksgiving Returns From Bathroom Having Gone Through Puberty",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Cousin_At_Thanksgiving_Returns-SB-IHA-socialcrop.jpg"
+  },
+  {
+   "title": "What Wishbone Wishes Are We Making?",
+   "url": "https://theonion.com/what-wishbone-wishes-are-we-making/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "What Wishbone Wishes Are We Making?",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Statshot-Wishbone_IHA_GR.jpg"
+  },
+  {
+   "title": "Nation Unanimously Rebukes ‘Healthy Twist’ on Stuffing",
+   "url": "https://theonion.com/nation-unanimously-rebukes-healthy-twist-on-stuffing/",
+   "date": "Thu, 26 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Nation Unanimously Rebukes ‘Healthy Twist’ On Stuffing",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Nation_Unanimously_NIB_PH-G-C.jpg"
+  },
+  {
+   "title": "Father’s Pornhub Search History Kind of Sweet",
+   "url": "https://theonion.com/fathers-pornhub-search-history-kind-of-sweet/",
+   "date": "Wed, 25 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Father’s Pornhub Search History Kind Of Sweet",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Fathers_Pornhub_NIB_G_PH.jpg"
+  },
+  {
+   "title": "Hotel Guests Debate Acceptability of Drinking Water From Bathroom Faucet",
+   "url": "https://theonion.com/hotel-guests-debate-acceptability-of-drinking-water-from-bathroom-faucet/",
+   "date": "Wed, 25 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Hotel Guests Debate Acceptability Of Drinking Water From Bathroom Faucet",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Hotel_Guests_NIB_IHA_PH.jpg"
+  },
+  {
+   "title": "Butterball Recalls 40,000 Turkeys for Proper Christian Burial",
+   "url": "https://theonion.com/butterball-recalls-40000-turkeys-for-proper-christian-burial/",
+   "date": "Wed, 25 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Butterball Recalls 40,000 Turkeys For Proper Christian Burial",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Butterball_Recalls_NIB_IHA_GR_R_v2.jpg"
+  },
+  {
+   "title": "‘Dancing With the Stars’ Contestants Perform Knee-Deep in Beans for Legume Night",
+   "url": "https://theonion.com/dancing-with-the-stars-contestants-perform-knee-deep-in-beans-for-legume-night/",
+   "date": "Wed, 25 Nov 2026 01:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "‘Dancing With The Stars’ Contestants Perform Knee-Deep In Beans For Legume Night",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Dancing_With_Stars_LegumeNIght_SB_IHA_GR-SOCIAL.jpg"
+  },
+  {
+   "title": "Are Men Consuming Too Much Porn at Full Volume on the Bus?",
+   "url": "https://theonion.com/are-men-consuming-too-much-porn-at-full-volume-on-the-bus/",
+   "date": "Tue, 24 Nov 2026 19:45:14 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Are Men Consuming Too Much Porn At Full Volume On The Bus?",
+   "image": null
+  },
+  {
+   "title": "Abdul El-Sayed Appeals to Trump’s Ego With Flintstones Vitamin He Might Think Is Him",
+   "url": "https://theonion.com/abdul-el-sayed-appeals-to-trumps-ego-with-flintstones-vitamin-he-might-think-is-him/",
+   "date": "Tue, 24 Nov 2026 16:45:08 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Abdul El-Sayed Appeals To Trump’s Ego With Flintstones Vitamin He Might Think Is Him",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Abdul_ElSayed_Appeals-NIB-IHA-G.jpg"
+  },
+  {
+   "title": "Adult Man Unsure How to Interact With Crossing Guard",
+   "url": "https://theonion.com/adult-man-unsure-how-to-interact-with-crossing-guard/",
+   "date": "Tue, 24 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Adult Man Unsure How To Interact With Crossing Guard",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Adult_Man_NIB_IHA_PH.jpg"
+  },
+  {
+   "title": "Tips for Traveling With Children",
+   "url": "https://theonion.com/tips-for-traveling-with-children/",
+   "date": "Tue, 24 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Tips For Traveling With Children",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/EXP_Travelling_With_Kids_S_PH.jpg"
+  },
+  {
+   "title": "Promising Pickleball Career Cut Short at 74",
+   "url": "https://theonion.com/promising-pickleball-career-cut-short-at-74/",
+   "date": "Tue, 24 Nov 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Promising Pickleball Career Cut Short At 74",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/promising-pickleball_SB_SS_PH_R_FPE_social.jpg"
+  },
+  {
+   "title": "French Town Rejects Ballot Measure to Silence Church Bells at Night",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/france-la-garnache-church-bells-night-vote/7691796064764/",
+   "date": "Mon, 30 Nov 2026 13:58:52 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7691796064764/2026/i/17960650968582/v1.5/French-town-rejects-ballot-measure-to-silence-church-bells-at-night.jpg",
+   "original_title": "French town rejects ballot measure to silence church bells at night"
+  },
+  {
+   "title": "Metal Detectorist Seeking Lost Ring Finds Explosive Blasting Cap",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/maine-metal-detector-lost-ring-blasting-cap/1611796059119/",
+   "date": "Mon, 30 Nov 2026 12:21:55 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1611796059119/2026/i/17960592564453/v1.5/Metal-detectorist-seeking-lost-ring-finds-explosive-blasting-cap.jpg",
+   "original_title": "Metal detectorist seeking lost ring finds explosive blasting cap"
+  },
+  {
+   "title": "Ohio 'Ghostbusters' Fan's Collection Reclaims World Record",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/guinness-world-records-ghostbusters-collection/8661796054739/",
+   "date": "Mon, 30 Nov 2026 11:11:31 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8661796054739/2026/i/17960550109641/v1.5/Ohio-Ghostbusters-fans-collection-reclaims-world-record.jpg",
+   "original_title": "Ohio 'Ghostbusters' fan's collection reclaims world record"
+  },
+  {
+   "title": "Charity Worker Rescues Stranded Octopus on Scottish Beach",
+   "url": "https://www.upi.com/Odd_News/2026/11/30/scotland-limekilns-stranded-octotpus-rescue/6141796053631/",
+   "date": "Mon, 30 Nov 2026 10:50:03 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6141796053631/2026/i/17960537577965/v1.5/Charity-worker-rescues-stranded-octopus-on-Scottish-beach.jpg",
+   "original_title": "Charity worker rescues stranded octopus on Scottish beach"
+  },
+  {
+   "title": "'Super Mario' NES Game Sells for Record-breaking $96,875",
+   "url": "https://www.upi.com/Odd_News/2026/11/25/super-mario-bros-heritage-auctions/8461795632257/",
+   "date": "Wed, 25 Nov 2026 13:47:05 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8461795632257/2026/i/17956323796148/v1.5/Super-Mario-NES-game-sells-for-record-breaking-96875.jpg",
+   "original_title": "'Super Mario' NES game sells for record-breaking $96,875"
+  },
+  {
+   "title": "Odd Thanksgiving: 5 Stories of Unusual Families",
+   "url": "https://www.upi.com/Odd_News/2026/11/25/odd-thanksgiving-families-listice/8431795630403/",
+   "date": "Wed, 25 Nov 2026 13:28:27 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8431795630403/2026/upi/2e0769a52e556a1d4139dce81a633528/v1.5/Odd-Thanksgiving-5-stories-of-unusual-families.jpg",
+   "original_title": "Odd Thanksgiving: 5 stories of unusual families"
+  },
+  {
+   "title": "Georgia Donkey's Tail Certified as the World's Longest",
+   "url": "https://www.upi.com/Odd_News/2026/11/25/guinness-world-records-longest-tail-donkey/9861795625258/",
+   "date": "Wed, 25 Nov 2026 11:52:14 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9861795625258/2026/i/17956254819233/v1.5/Georgia-donkeys-tail-certified-as-the-worlds-longest.jpg",
+   "original_title": "Georgia donkey's tail certified as the world's longest"
+  },
+  {
+   "title": "Stray Pit Bull Found in Las Vegas Weighs in at 137 Pounds",
+   "url": "https://www.upi.com/Odd_News/2026/11/25/pit-bull-king-twice-normal-weight/7701795624367/",
+   "date": "Wed, 25 Nov 2026 11:39:12 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7701795624367/2026/i/17956247347338/v1.5/Stray-pit-bull-found-in-Las-Vegas-weighs-in-at-137-pounds.jpg",
+   "original_title": "Stray pit bull found in Las Vegas weighs in at 137 pounds"
+  },
+  {
+   "title": "Two Men Scale Ecuador Mountain for Record-breaking Chess Game",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/latam-ecuador-guinness-world-records-highest-altitude-chess/7631795545070/",
+   "date": "Tue, 24 Nov 2026 13:34:20 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7631795545070/2026/i/17955451718816/v1.5/Two-men-scale-Ecuador-mountain-for-record-breaking-chess-game.jpg",
+   "original_title": "Two men scale Ecuador mountain for record-breaking chess game"
+  },
+  {
+   "title": "Quick Decision Earns Md. Man His Second Big Lottery Prize",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/lotto-maryland-lottery-last-minute-decision/8461795544444/",
+   "date": "Tue, 24 Nov 2026 13:22:38 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8461795544444/2026/upi/496552d78226f4e2c08feb08bcae2000/v1.5/Quick-decision-earns-Md-man-his-second-big-lottery-prize.jpg",
+   "original_title": "Quick decision earns Md. man his second big lottery prize"
+  },
+  {
+   "title": "Strangers Rescue Woman Being Chased by Aggressive Turkeys in Mass.",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/aggressive-turkeys-Newton-massachusetts-chase/5671795543475/",
+   "date": "Tue, 24 Nov 2026 13:09:58 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5671795543475/2026/i/17955436956469/v1.5/Strangers-rescue-woman-being-chased-by-aggressive-turkeys-in-Mass.jpg",
+   "original_title": "Strangers rescue woman being chased by aggressive turkeys in Mass."
+  },
+  {
+   "title": "Amazon Delivery Drone Crashes Into Michigan Garage",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/amazon-drone-crash-huntington-woods-michigan/2021795542107/",
+   "date": "Tue, 24 Nov 2026 12:47:09 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2021795542107/2026/i/17955423848163/v1.5/Amazon-delivery-drone-crashes-into-Michigan-garage.jpg",
+   "original_title": "Amazon delivery drone crashes into Michigan garage"
+  },
+  {
+   "title": "Watc: Escaped Cat Delays Delta Flight in Boston",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/delta-air-lines-logan-airport-escaped-cat/8911795538672/",
+   "date": "Tue, 24 Nov 2026 11:48:48 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8911795538672/2026/upi/883c0ba528f62894a220ee2ba47ae2db/v1.5/Escaped-cat-delays-Delta-flight-in-Boston.jpg",
+   "original_title": "Watc: Escaped cat delays Delta flight in Boston"
+  },
+  {
+   "title": "Officials: Animal Spotted in Istalbul Was Not a Lion",
+   "url": "https://www.upi.com/Odd_News/2026/11/24/turkey-loose-lioness-lion-not-a-big-cat-Istanbul/1091795537896/",
+   "date": "Tue, 24 Nov 2026 11:37:29 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1091795537896/2026/upi/e25f078233a27f167f41db37d0090ac9/v1.5/Officials-Animal-spotted-in-Istalbul-was-not-a-lion.jpg",
+   "original_title": "Officials: Animal spotted in Istalbul was not a lion"
+  },
   {
    "title": "Nvidia Stock Surges After Aroused Jensen Huang Announces He’s Close",
    "url": "https://theonion.com/nvidia-stock-surges-after-aroused-jensen-huang-announces-hes-close/",

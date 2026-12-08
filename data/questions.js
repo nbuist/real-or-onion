@@ -1,6 +1,546 @@
 window.QUESTION_BANK = {
- "generated": "2026-12-01 07:30",
+ "generated": "2026-12-08 05:32",
  "questions": [
+  {
+   "title": "Howard Lutnick Halfway to Little St. James Before Remembering They Closed That Place Down",
+   "url": "https://theonion.com/howard-lutnick-halfway-to-little-st-james-before-remembering-they-closed-that-place-down/",
+   "date": "Mon, 07 Dec 2026 20:44:47 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Howard Lutnick Halfway To Little St. James Before Remembering They Closed That Place Down",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Howard_Lutnick_NIB_G_GR.jpg"
+  },
+  {
+   "title": "Charles Stafford",
+   "url": "https://theonion.com/charles-stafford/",
+   "date": "Mon, 07 Dec 2026 20:41:24 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Charles Stafford",
+   "image": null
+  },
+  {
+   "title": "Marcia Sloane",
+   "url": "https://theonion.com/marcia-sloane/",
+   "date": "Mon, 07 Dec 2026 20:35:07 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Marcia Sloane",
+   "image": null
+  },
+  {
+   "title": "James Hogan",
+   "url": "https://theonion.com/james-hogan/",
+   "date": "Mon, 07 Dec 2026 20:07:24 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "James Hogan",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Hogan_Obits_G_PH_R.jpg"
+  },
+  {
+   "title": "Janine Poole",
+   "url": "https://theonion.com/janine-poole/",
+   "date": "Mon, 07 Dec 2026 19:43:56 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Janine Poole",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Poole_Obits_G_PH_R.jpg"
+  },
+  {
+   "title": "Linus Warner",
+   "url": "https://theonion.com/linus-warner/",
+   "date": "Mon, 07 Dec 2026 19:32:23 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Linus Warner",
+   "image": null
+  },
+  {
+   "title": "Nervous Man Practicing Eric Clapton Facts on Way to Meet New Girlfriend’s Father",
+   "url": "https://theonion.com/nervous-man-practicing-eric-clapton-facts-on-way-to-meet-new-girlfriends-father/",
+   "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Nervous Man Practicing Eric Clapton Facts On Way To Meet New Girlfriend’s Father",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Nervous_Man_Practicing_NIB-PH-G.jpg"
+  },
+  {
+   "title": "Buffalo Wild Wings Pledges to Stop Performing Nutritional Experiments on Divorced Dads",
+   "url": "https://theonion.com/buffalo-wild-wings-pledges-to-stop-performing-nutritional-experiments-on-divorced-dads/",
+   "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Buffalo Wild Wings Pledges To Stop Performing Nutritional Experiments On Divorced Dads",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Buffalo_Wild_Wings_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "Scalper Touts Jets Tickets’ Poor Sight Lines",
+   "url": "https://theonion.com/scalper-touts-jets-tickets-poor-sight-lines/",
+   "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Scalper Touts Jets Tickets’ Poor Sight Lines",
+   "image": null
+  },
+  {
+   "title": "Robert Pattinson Looks Down at Hand to Remember Which Movie He Promoting",
+   "url": "https://theonion.com/robert-pattinson-looks-down-at-hand-to-remember-which-movie-he-promoting/",
+   "date": "Mon, 07 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Robert Pattinson Looks Down At Hand To Remember Which Movie He Promoting",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Robert_Pattinson_Looks_Down_SB_IHA-GR-SOCIAL.jpg"
+  },
+  {
+   "title": "Annoying Uber Driver Won’t Shut Up About Car’s Brakes Not Working",
+   "url": "https://theonion.com/annoying-uber-driver-wont-shut-up-about-cars-brakes-not-working/",
+   "date": "Fri, 04 Dec 2026 21:27:33 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Annoying Uber Driver Won’t Shut Up About Car’s Brakes Not Working",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Annoying_Uber_NIB_IHA_PH_Redeliver.jpg"
+  },
+  {
+   "title": "Tattoo Removal Tech Unaware She’s Been Lasering Pete Davidson’s Nipple for Past 20 Minutes",
+   "url": "https://theonion.com/tattoo-removal-tech-unaware-shes-been-lasering-pete-davidsons-nipple-for-past-20-minutes/",
+   "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Tattoo Removal Tech Unaware She’s Been Lasering Pete Davidson’s Nipple For Past 20 Minutes",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Tattoo_Removal_Tech_NIB_PH-G.jpg"
+  },
+  {
+   "title": "AIPAC Spends $4.3 Million in Lincoln Middle School Class President Race",
+   "url": "https://theonion.com/aipac-spends-4-3-million-in-lincoln-middle-school-class-president-race/",
+   "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "AIPAC Spends $4.3 Million In Lincoln Middle School Class President Race",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/AIPAC_Spends_NIB_IHA-GR.jpg"
+  },
+  {
+   "title": "HHS Tightens Restrictions on Amount of Love That Can Go Into Food",
+   "url": "https://theonion.com/hhs-tightens-restrictions-on-amount-of-love-that-can-go-into-food/",
+   "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "HHS Tightens Restrictions On Amount Of Love That Can Go Into Food",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/HHS_Tightens_NIB_G_PH.jpg"
+  },
+  {
+   "title": "Taylor Swift Trademarks Female Friendship",
+   "url": "https://theonion.com/taylor-swift-trademarks-female-friendship/",
+   "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Taylor Swift Trademarks Female Friendship",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Taylor_Swift_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "Harry and Meghan Denied Taxpayer-Funded Paparazzi",
+   "url": "https://theonion.com/harry-and-meghan-denied-taxpayer-funded-paparazzi/",
+   "date": "Fri, 04 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Harry And Meghan Denied Taxpayer-Funded Paparazzi",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Harry_And_Meghan_NIB-PH-G.jpg"
+  },
+  {
+   "title": "IRS Releases Bigfoot’s Tax Records",
+   "url": "https://theonion.com/irs-releases-bigfoots-tax-records/",
+   "date": "Thu, 03 Dec 2026 20:19:32 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "IRS Releases Bigfoot’s Tax Records",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/IRS_Releases_Bigfoots-NIB-PH.jpg"
+  },
+  {
+   "title": "Warren Buffett Leaves Each of His Children Healthy, Milk-Producing Goat",
+   "url": "https://theonion.com/warren-buffett-leaves-each-of-his-children-healthy-milk-producing-goat/",
+   "date": "Thu, 03 Dec 2026 20:17:17 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Warren Buffett Leaves Each Of His Children Healthy, Milk-Producing Goat",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Warren_Buffet_Leaves-NIB-PH-G.jpg"
+  },
+  {
+   "title": "Assembly Not Included",
+   "url": "https://theonion.com/assembly-not-included/",
+   "date": "Thu, 03 Dec 2026 16:34:13 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Assembly Not Included",
+   "image": null
+  },
+  {
+   "title": "Chinchilla Included",
+   "url": "https://theonion.com/chinchilla-included/",
+   "date": "Thu, 03 Dec 2026 16:32:42 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Chinchilla Included",
+   "image": null
+  },
+  {
+   "title": "Don’t Lie, You Don’t Know What “Sq. Ft.” Actually Is",
+   "url": "https://theonion.com/dont-lie-you-dont-know-what-sq-ft-actually-is/",
+   "date": "Thu, 03 Dec 2026 16:31:20 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Don’t Lie, You Don’t Know What “Sq. Ft.” Actually Is",
+   "image": null
+  },
+  {
+   "title": "3-Bed, 2-Bath Craftsman",
+   "url": "https://theonion.com/3-bed-2-bath-craftsman/",
+   "date": "Thu, 03 Dec 2026 16:29:13 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "3-Bed, 2-Bath Craftsman",
+   "image": null
+  },
+  {
+   "title": "Serious Pool Player Brings Own Table to Dive Bar",
+   "url": "https://theonion.com/serious-pool-player-brings-own-table-to-dive-bar/",
+   "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Serious Pool Player Brings Own Table To Dive Bar",
+   "image": null
+  },
+  {
+   "title": "DraftKings Launches New ‘Everyone Who Gambles Gets Rich’ Ad Campaign",
+   "url": "https://theonion.com/draftkings-launches-new-everyone-who-gambles-gets-rich-ad-campaign/",
+   "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "DraftKings Launches New ‘Everyone Who Gambles Gets Rich’ Ad Campaign",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/DraftKings_Launches_NIB_G_GR-socials.jpg"
+  },
+  {
+   "title": "All the Stars We Lost in 2026 at the Hands of June Squibb",
+   "url": "https://theonion.com/all-the-stars-we-lost-in-2026-at-the-hands-of-june-squibb/",
+   "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "All The Stars We Lost In 2026 At The Hands Of June Squibb",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/All_The_Stars-MAG-PH-G.jpg"
+  },
+  {
+   "title": "Warren Buffett Buried in Humble Roadside Ditch",
+   "url": "https://theonion.com/warren-buffett-buried-in-humble-roadside-ditch/",
+   "date": "Wed, 02 Dec 2026 19:10:10 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Warren Buffett Buried In Humble Roadside Ditch",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Warren_Buffett_Buried-SB-PH-G_socialcrop.jpg"
+  },
+  {
+   "title": "Lizard Would Give Anything to Have Nipples",
+   "url": "https://theonion.com/lizard-would-give-anything-to-have-nipples/",
+   "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Lizard Would Give Anything To Have Nipples",
+   "image": null
+  },
+  {
+   "title": "DNC Opens Primary Debates to Anyone With Spot-On Obama Impression",
+   "url": "https://theonion.com/dnc-opens-primary-debates-to-anyone-with-spot-on-obama-impression/",
+   "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "DNC Opens Primary Debates To Anyone With Spot-On Obama Impression",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/DNC_Opens_Midterms_NIB_PH-G.jpg"
+  },
+  {
+   "title": "Security Guard Chasing Streaker Also Nude",
+   "url": "https://theonion.com/security-guard-chasing-streaker-also-nude/",
+   "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Security Guard Chasing Streaker Also Nude",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Security_Guard_SB_G_GR-socials.jpg"
+  },
+  {
+   "title": "Pentagon Strips Black War Heroes of Names",
+   "url": "https://theonion.com/pentagon-strips-black-war-heroes-of-names/",
+   "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Pentagon Strips Black War Heroes Of Names",
+   "image": "https://theonion.com/wp-content/uploads/2026/12/Pentagon_Strips_NIB_G_PH-socials.jpg"
+  },
+  {
+   "title": "‘GTA VI’ Briefly Gives Man Thing in Common With Other Men",
+   "url": "https://theonion.com/gta-vi-briefly-gives-man-thing-in-common-with-other-men/",
+   "date": "Tue, 01 Dec 2026 15:57:59 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "‘GTA VI’ Briefly Gives Man Thing In Common With Other Men",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/GTA_VI_Briefly_Gives-NIB-PH-G_SOCIAL.jpg"
+  },
+  {
+   "title": "Broke Woman Forced to Age Gracefully",
+   "url": "https://theonion.com/broke-woman-forced-to-age-gracefully/",
+   "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "Broke Woman Forced To Age Gracefully",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/Broke_Woman_Forced-NIB-PH-R.jpg"
+  },
+  {
+   "title": "OpenAI Publishes 5,000-Page Report Illustrating Downsides of Water",
+   "url": "https://theonion.com/openai-publishes-5000-page-report-illustrating-downsides-of-water/",
+   "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "OpenAI Publishes 5,000-Page Report Illustrating Downsides Of Water",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/OpenAI_Publishes_5000-Story-PH-G_FPE.jpg"
+  },
+  {
+   "title": "New ‘Godzilla’ Trailer Focuses on Bitter Divorce With Kong",
+   "url": "https://theonion.com/new-godzilla-trailer-focuses-on-bitter-divorce-with-kong/",
+   "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "New ‘Godzilla’ Trailer Focuses On Bitter Divorce With Kong",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/New_Godzilla_Trailer-NIB-IHA_fpe.jpg"
+  },
+  {
+   "title": "John Harbaugh Shouts in Pain After Brother Jim Stubs Toe on Other Side of Country",
+   "url": "https://theonion.com/john-harbaugh-shouts-in-pain-after-brother-jim-stubs-toe-on-other-side-of-country/",
+   "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+   "source": "The Onion",
+   "real": false,
+   "original_title": "John Harbaugh Shouts In Pain After Brother Jim Stubs Toe On Other Side Of Country",
+   "image": "https://theonion.com/wp-content/uploads/2026/11/John_Harbaugh_SB_G_GR-socials.jpg"
+  },
+  {
+   "title": "Lost Stuffed Animal Put to Work at North Dakota Airport",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/",
+   "date": "Mon, 07 Dec 2026 13:35:46 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8611796668374/2026/i/17966685296647/v1.5/Lost-stuffed-animal-put-to-work-at-North-Dakota-airport.jpg",
+   "original_title": "Lost stuffed animal put to work at North Dakota airport"
+  },
+  {
+   "title": "Lottery Vending Machine Mistake Earns Ohio Man $484,145",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/lotto-Ohio-Lottery-vending-machine-mistake/2121796667907/",
+   "date": "Mon, 07 Dec 2026 13:27:08 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2121796667907/2026/i/17966679951430/v1.5/Lottery-vending-machine-mistake-earns-Ohio-man-484145.jpg",
+   "original_title": "Lottery vending machine mistake earns Ohio man $484,145"
+  },
+  {
+   "title": "Eight People Smash 313 Vinyl Records in 30 Seconds",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/guinness-world-records-david-rush-smashed-vinyl-records-team/6381796665052/",
+   "date": "Mon, 07 Dec 2026 12:42:17 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6381796665052/2026/i/17966653143896/v1.5/Eight-people-smash-313-vinyl-records-in-30-seconds.jpg",
+   "original_title": "Eight people smash 313 vinyl records in 30 seconds"
+  },
+  {
+   "title": "Gas Station's Stolen Dinosaur Statue Found at Side of Wash. Road",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/stolen-dinosaur-statue-sinclair-blaine-washington/9161796664579/",
+   "date": "Mon, 07 Dec 2026 12:31:53 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9161796664579/2026/i/17966646924840/v1.5/Gas-stations-stolen-dinosaur-statue-found-at-side-of-Wash-road.jpg",
+   "original_title": "Gas station's stolen dinosaur statue found at side of Wash. road"
+  },
+  {
+   "title": "Police Warn of 7 Cows on the Loose on Prince Edward Island",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/canada-prince-edward-island-loose-cows/1211796663274/",
+   "date": "Mon, 07 Dec 2026 12:11:30 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1211796663274/2026/upi/b7092a6871fdaa6365ab04d0779f1c92/v1.5/Police-warn-of-7-cows-on-the-loose-on-Prince-Edward-Island.jpg",
+   "original_title": "Police warn of 7 cows on the loose on Prince Edward Island"
+  },
+  {
+   "title": "Michigan Deputies Wrangle Loose Horse on the Highway",
+   "url": "https://www.upi.com/Odd_News/2026/12/07/loose-horse-genesee-county/7501796662634/",
+   "date": "Mon, 07 Dec 2026 12:00:50 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7501796662634/2026/i/17966628029236/v1.5/Michigan-deputies-wrangle-loose-horse-on-the-highway.jpg",
+   "original_title": "Michigan deputies wrangle loose horse on the highway"
+  },
+  {
+   "title": "Bush Baby Caught on Camera Trying to Enter Cafe",
+   "url": "https://www.upi.com/Odd_News/2026/12/04/safrica-bush-baby-cafe/2621796408913/",
+   "date": "Fri, 04 Dec 2026 13:31:27 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2621796408913/2026/i/17964090712099/v1.5/Bush-baby-caught-on-camera-trying-to-enter-cafe.jpg",
+   "original_title": "Bush baby caught on camera trying to enter cafe"
+  },
+  {
+   "title": "Stranded Skydiver Rescued From Tree in England",
+   "url": "https://www.upi.com/Odd_News/2026/12/04/skydiver-rescued-tree-humberside-england/4091796407923/",
+   "date": "Fri, 04 Dec 2026 13:14:11 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4091796407923/2026/i/17964080244609/v1.5/Stranded-skydiver-rescued-from-tree-in-England.jpg",
+   "original_title": "Stranded skydiver rescued from tree in England"
+  },
+  {
+   "title": "World's Smallest Film Camera Is Under an Inch Tall",
+   "url": "https://www.upi.com/Odd_News/2026/12/04/australia-guinness-world-records-smallest-film-camera/7071796403948/",
+   "date": "Fri, 04 Dec 2026 12:09:17 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7071796403948/2026/i/17964040929732/v1.5/Worlds-smallest-film-camera-is-under-an-inch-tall.jpg",
+   "original_title": "World's smallest film camera is under an inch tall"
+  },
+  {
+   "title": "Escaped Emu Captured Safely on Texas Road",
+   "url": "https://www.upi.com/Odd_News/2026/12/04/escaped-emu-el-paso-texas/8871796399979/",
+   "date": "Fri, 04 Dec 2026 11:02:16 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8871796399979/2026/i/17964000959695/v1.5/Escaped-emu-captured-safely-on-Texas-road.jpg",
+   "original_title": "Escaped emu captured safely on Texas road"
+  },
+  {
+   "title": "First Cold-stunned Turtle of the Year Rescued in New York",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/cold-stunned-sea-turtle-long-island-new-york/7221796324823/",
+   "date": "Thu, 03 Dec 2026 14:09:49 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/7221796324823/2026/i/17963249603403/v1.5/First-cold-stunned-turtle-of-the-year-rescued-in-New-York.jpg",
+   "original_title": "First cold-stunned turtle of the year rescued in New York"
+  },
+  {
+   "title": "Indiana Man's Ohio Visit Pays Off With a $30,000 Lottery Win",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/lotto-ohio-lottery-Indiana-man-visits-ohio/5531796324373/",
+   "date": "Thu, 03 Dec 2026 14:01:12 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/5531796324373/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/Indiana-mans-Ohio-visit-pays-off-with-a-30000-lottery-win.jpg",
+   "original_title": "Indiana man's Ohio visit pays off with a $30,000 lottery win"
+  },
+  {
+   "title": "Mysterious Fireball Erupts in the Night Sky Over Oregon",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/fireball-meteor-oregon-bolide-satellite/8281796323802/",
+   "date": "Thu, 03 Dec 2026 13:55:54 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8281796323802/2026/i/17963240958803/v1.5/Mysterious-fireball-erupts-in-the-night-sky-over-Oregon.jpg",
+   "original_title": "Mysterious fireball erupts in the night sky over Oregon"
+  },
+  {
+   "title": "Man Uses Golf Clubs to Juggle a Golf Ball for Nearly 5 Miles",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/india-guinness-world-records-golf-clubs-ball-controlling-distance/2681796322390/",
+   "date": "Thu, 03 Dec 2026 13:29:51 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2681796322390/2026/i/17963225533949/v1.5/Man-uses-golf-clubs-to-juggle-a-golf-ball-for-nearly-5-miles.jpg",
+   "original_title": "Man uses golf clubs to juggle a golf ball for nearly 5 miles"
+  },
+  {
+   "title": "Pelican Rescued From Discarded Fishing Hook in California",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/seaside-california-pelican-fishing-hook/9971796314156/",
+   "date": "Thu, 03 Dec 2026 11:11:59 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9971796314156/2026/i/17963142971734/v1.5/Pelican-rescued-from-discarded-fishing-hook-in-California.jpg",
+   "original_title": "Pelican rescued from discarded fishing hook in California"
+  },
+  {
+   "title": "Loose Goat Leads Washington Police on Foot Chase",
+   "url": "https://www.upi.com/Odd_News/2026/12/03/loose-goat-burien-washington/2351796313073/",
+   "date": "Thu, 03 Dec 2026 10:53:19 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/2351796313073/2026/i/17963131524523/v1.5/Loose-goat-leads-Washington-police-on-foot-chase.jpg",
+   "original_title": "Loose goat leads Washington police on foot chase"
+  },
+  {
+   "title": "Cat Stows Away in Amazon Return Package for 600-mile Adventure",
+   "url": "https://www.upi.com/Odd_News/2026/12/02/cat-stows-away-Amazon-package-600-miles/9251796233971/",
+   "date": "Wed, 02 Dec 2026 12:57:01 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9251796233971/2026/i/17962341659978/v1.5/Cat-stows-away-in-Amazon-return-package-for-600-mile-adventure.jpg",
+   "original_title": "Cat stows away in Amazon return package for 600-mile adventure"
+  },
+  {
+   "title": "Maryland Woman Changes Routine, Wins $50,000 Lottery Prize",
+   "url": "https://www.upi.com/Odd_News/2026/12/02/lotto-Maryland-Lottery-change-routine/1341796231319/",
+   "date": "Wed, 02 Dec 2026 12:15:51 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1341796231319/2026/upi/6c1790ea3fd8de7d2e59ee98604c164e/v1.5/Maryland-woman-changes-routine-wins-50000-lottery-prize.jpg",
+   "original_title": "Maryland woman changes routine, wins $50,000 lottery prize"
+  },
+  {
+   "title": "World's Largest Marching Band Features 13,919 Musicians",
+   "url": "https://www.upi.com/Odd_News/2026/12/02/latam-venezuela-guinness-world-records-marching-band/1071796229564/",
+   "date": "Wed, 02 Dec 2026 11:45:13 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1071796229564/2026/i/17962298682110/v1.5/Worlds-largest-marching-band-features-13919-musicians.jpg",
+   "original_title": "World's largest marching band features 13,919 musicians"
+  },
+  {
+   "title": "Loose Zebra Caught on Camera in Oklahoma City",
+   "url": "https://www.upi.com/Odd_News/2026/12/02/loose-zebra-oklahoma-city/1011796229061/",
+   "date": "Wed, 02 Dec 2026 11:33:45 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/1011796229061/2026/i/17962292068562/v1.5/Loose-zebra-caught-on-camera-in-Oklahoma-City.jpg",
+   "original_title": "Loose zebra caught on camera in Oklahoma City"
+  },
+  {
+   "title": "Mystery Chicken Found Wandering Loose in New Jersey Town",
+   "url": "https://www.upi.com/Odd_News/2026/12/01/westville-new-jersey-loose-chicken/4261796154568/",
+   "date": "Tue, 01 Dec 2026 14:51:36 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/4261796154568/2026/i/17961546639324/v1.5/Mystery-chicken-found-wandering-loose-in-New-Jersey-town.jpg",
+   "original_title": "Mystery chicken found wandering loose in New Jersey town"
+  },
+  {
+   "title": "N.C. Man Wins $100,000 Lottery Prize on Thanksgiving",
+   "url": "https://www.upi.com/Odd_News/2026/12/01/lotto-North-Carolina-Education-Lottery-thanksgiving/6261796145765/",
+   "date": "Tue, 01 Dec 2026 14:46:40 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/6261796145765/2026/upi/0143abb5301ae6fa4c0de7dedbeeb45a/v1.5/NC-man-wins-100000-lottery-prize-on-Thanksgiving.jpg",
+   "original_title": "N.C. man wins $100,000 lottery prize on Thanksgiving"
+  },
+  {
+   "title": "Xerox Replacing Printer Labels After QR Codes Lead to Adult Site",
+   "url": "https://www.upi.com/Odd_News/2026/12/01/xerox-qr-code-printers-service-adult-site/8941796150348/",
+   "date": "Tue, 01 Dec 2026 13:47:03 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/8941796150348/2026/i/17961507951944/v1.5/Xerox-replacing-printer-labels-after-QR-codes-lead-to-adult-site.jpg",
+   "original_title": "Xerox replacing printer labels after QR codes lead to adult site"
+  },
+  {
+   "title": "'Slopaganda' Chosen as Oxford's World of the Year 2026",
+   "url": "https://www.upi.com/Odd_News/2026/12/01/oxford-university-press-word-of-the-year-slopaganda/9791796145538/",
+   "date": "Tue, 01 Dec 2026 12:25:05 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/9791796145538/2026/i/17961459659116/v1.5/Slopaganda-chosen-as-Oxfords-World-of-the-Year-2026.jpg",
+   "original_title": "'Slopaganda' chosen as Oxford's World of the Year 2026"
+  },
+  {
+   "title": "Wandering Sea Lion Visits California Fire Station",
+   "url": "https://www.upi.com/Odd_News/2026/12/01/cal-fire-san-mateo-Pescadero-sea-lion/3201796141457/",
+   "date": "Tue, 01 Dec 2026 11:13:14 -0500",
+   "source": "UPI",
+   "real": true,
+   "image": "https://cdnph.upi.com/ph/st/th/3201796141457/2026/i/17961415569003/v1.5/Wandering-sea-lion-visits-California-fire-station.jpg",
+   "original_title": "Wandering sea lion visits California fire station"
+  },
   {
    "title": "Man Grateful Visiting Parents Gone So He Can Return to Pathetic Existence",
    "url": "https://theonion.com/man-grateful-visiting-parents-gone-so-he-can-return-to-pathetic-existence/",
